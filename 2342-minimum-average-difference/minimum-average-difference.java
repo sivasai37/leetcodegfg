@@ -14,10 +14,9 @@ class Solution {
             lsum += nums[i];
             rsum = ts - lsum;
             long lsuma = (lsum) / (i + 1);
-             long rsuma = (i == n - 1) ? 0 : rsum / (n - i - 1);
-
-            long abs = Math.abs(lsuma-rsuma);
-            if(ans>abs){
+           long rsuma = (i == n - 1) ? 0 : rsum / (n - i - 1);
+            long abs = Math.abs(lsuma - rsuma);
+            if (ans > abs) {
                 ans = abs;
                 ind = i;
             }
