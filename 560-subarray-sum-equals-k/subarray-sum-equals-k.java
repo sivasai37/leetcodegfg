@@ -10,7 +10,6 @@ class Solution {
                 count += hm.get(ps - k);
             }
             hm.put(ps, hm.getOrDefault(ps, 0) + 1);
-
         }
         return count;
     }
