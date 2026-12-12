@@ -9,9 +9,7 @@ class Solution {
         HashMap<Integer, HashSet<Integer>> hm = new HashMap<>();
 
         for (int i = 0; i < len; i++) {
-
             hm.putIfAbsent(reservedSeats[i][0], new HashSet<>());
-
             hm.get(reservedSeats[i][0]).add(reservedSeats[i][1]);
         }
 
@@ -44,7 +42,7 @@ class Solution {
                 }
             }
 
-            if (l && r) {
+            if (l && r && m) {
                 ans += 2;
             } else if (l || m || r) {
                 ans += 1;
