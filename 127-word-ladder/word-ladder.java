@@ -11,7 +11,6 @@ class Pair {
 class Solution {
     public int ladderLength(String beginWord, String endWord,
                             List<String> wordList) {
-
         HashSet<String> set = new HashSet<>(wordList);
 
         if (!set.contains(endWord)) {
@@ -33,22 +32,19 @@ class Solution {
             if (s.equals(endWord)) {
                 return d;
             }
-
+            
             for (int i = 0; i < s.length(); i++) {
                 char[] arr = s.toCharArray();
+                
                 char org = arr[i];
 
                 for (char c = 'a'; c <= 'z'; c++) {
                     if (c == org) {
                         continue;
                     }
-
                     arr[i] = c;
                     String newString = new String(arr);
-
-                    if (set.contains(newString)
-                            && !visited.contains(newString)) {
-
+                    if (set.contains(newString)  && !visited.contains(newString)) {
                         visited.add(newString);
                         q.add(new Pair(newString, d + 1));
                     }
