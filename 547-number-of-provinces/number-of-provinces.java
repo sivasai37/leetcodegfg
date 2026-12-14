@@ -10,8 +10,7 @@ class Solution {
             for (int j = 0; j < n; j++) {
                 if (i != j && isConnected[i][j] == 1) {
                     adj.get(i).add(j);
-                     adj.get(j).add(i);
-
+                    adj.get(j).add(i);
                 }
             }
         }
